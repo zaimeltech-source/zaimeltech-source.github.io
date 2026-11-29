@@ -1,7 +1,6 @@
 google.com, pub-1627966208675321, DIRECT, f08c47fec0942fa0
 rubiconproject.com, 22884, DIRECT, 0bfd66d529a55807
 inmobi.com, 2d6d0922ae7b424a99599964b3925e2e, DIRECT, 83e75a7ae333ca9d
-inmobi.com, 2d6d0922ae7b424a99599964b3925e2e, DIRECT, 83e75a7ae333ca9d
 mintegral.com, 10003, RESELLER
 thunder-monetize.com, 3905806597, RESELLER
 blis.com, 33, RESELLER, 61453ae19a4b73f4
